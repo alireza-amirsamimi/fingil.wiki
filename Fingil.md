@@ -1,3 +1,2 @@
-Fingil is a small script written in Bash to Solve wrong selection of Keyboard Language for persian users.
-Example:
+فینگیل یک اسکریپت کوچک برای حل مشکل انتخاب اشتباه زبان صفحه کلید برای کاربران فارسی زبان است.مثال:
 یعزنیعزنلخ.زخپ -> duckduckgo.com
